@@ -10,6 +10,12 @@
  * </div>
  * </div>
  */
+import React from "react";
+// import ReactDOM from "react-dom"; // earlier we are using this but now this is
+//  deprecated so we usE "react-dom/client"
+import ReactDOM from "react-dom/client";
+
+
 const parent = React.createElement("div",{id:"parent"},[
     React.createElement("div",
         {id:"child"},[
